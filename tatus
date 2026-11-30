@@ -1,0 +1,10 @@
+* [33me9a5276[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m)[m Fix shared catalog import
+* [33m545e7dc[m fix
+* [33meb61e86[m Fix shared catalog import for deployment
+* [33mc333c8e[m Fix shared catalog import for deployment
+* [33md06d215[m Remove invalid shared package dependency
+* [33mc3f2d14[m Remove invalid shared package dependency
+* [33m58f55d3[m add the end points
+* [33m7fa471e[m Remove node_modules and dist from Git tracking
+* [33m1bfe980[m ignore
+* [33md44210d[m first commit
