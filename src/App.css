@@ -240,20 +240,12 @@ button {
   letter-spacing: 1.7px;
   font-weight: 800
 }
-<<<<<<< HEAD
-=======
-
->>>>>>> origin/main
 .hero h1 {
   font: 800 clamp(48px, 5vw, 70px)/1.02 Manrope, sans-serif;
   letter-spacing: -3.5px;
   margin: 22px 0 15px;
   color: #2a2039
 }
-<<<<<<< HEAD
-=======
-
->>>>>>> origin/main
 .hero h1 em,
 .section-heading h2 em,
 .promo-banner h2 em,
@@ -261,10 +253,6 @@ button {
   color: #7641d0;
   font-style: normal
 }
-<<<<<<< HEAD
-=======
-
->>>>>>> origin/main
 .hero-copy>p {
   max-width: 380px;
   color: #72677f;
