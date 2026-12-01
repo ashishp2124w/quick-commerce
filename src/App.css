@@ -2720,3 +2720,36 @@ footer {
  .qb-mini-summary { gap:7px 12px; }
 }
 @media(max-width:390px) { .qb-form-grid { grid-template-columns:1fr; } .qb-form-grid .wide { grid-column:auto; } .qb-methods { grid-template-columns:1fr; } }
+
+
+.cart-summary-footer {
+  padding: 16px;
+  border-top: 1px solid #eee;
+}
+
+.cart-summary-total {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 14px;
+  font-size: 16px;
+}
+
+.add-to-cart-btn {
+  width: 100%;
+  padding: 14px 18px;
+  border: none;
+  border-radius: 10px;
+  background: #16a34a;
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.add-to-cart-btn:hover {
+  background: #15803d;
+}

@@ -1,4 +1,5 @@
-import { ArrowRight, Minus, Plus, ShoppingBag, Trash2, X } from 'lucide-react'
+
+import { ArrowRight, ShoppingBag, X } from 'lucide-react'
 
 export interface CartSummaryItem {
   id: number
@@ -28,26 +29,65 @@ export default function CartSummaryCard({
   subtotal,
   delivery,
   total,
-  onQuantityChange,
-  onRemove,
   onViewCart,
   onDismiss,
 }: CartSummaryCardProps) {
-  return <aside className="cart-summary-card" aria-label="Cart summary">
-    <div className="cart-summary-header">
-      <div className="cart-summary-title"><ShoppingBag size={18}/><b>Your basket</b><span>{itemCount} items</span></div>
-      <button className="cart-summary-close" onClick={onDismiss} aria-label="Close cart summary"><X size={17}/></button>
-    </div>
-    <div className="cart-summary-items">
-      {items.map(item => <article className="cart-summary-item" key={item.id}>
-        <div className="cart-summary-image" style={{ background: item.color }} aria-hidden="true">{item.emoji}</div>
-        <div className="cart-summary-product">
-          <b>{item.name}</b>
-          <small>{item.unit} · ₹{item.price} each</small>
-          <strong>₹{item.price * item.quantity}</strong>
+  return (
+    <aside className="cart-summary-card" aria-label="Cart summary">
+
+      <div className="cart-summary-header">
+        <div className="cart-summary-title">
+          <ShoppingBag size={18} />
+          <b>Your basket</b>
+          <span>{itemCount} items</span>
         </div>
-      </article>)}
-    </div>
-    
-  </aside>
+
+        <button
+          className="cart-summary-close"
+          onClick={onDismiss}
+          aria-label="Close cart summary"
+        >
+          <X size={17} />
+        </button>
+      </div>
+
+      <div className="cart-summary-items">
+        {items.map(item => (
+          <article className="cart-summary-item" key={item.id}>
+            <div
+              className="cart-summary-image"
+              style={{ background: item.color }}
+              aria-hidden="true"
+            >
+              {item.emoji}
+            </div>
+
+            <div className="cart-summary-product">
+              <b>{item.name}</b>
+              <small>{item.unit} · ₹{item.price} each</small>
+              <strong>₹{item.price * item.quantity}</strong>
+            </div>
+          </article>
+        ))}
+      </div>
+
+      {/* Cart Summary Footer */}
+      <div className="cart-summary-footer">
+        <div className="cart-summary-total">
+          <span>Total amount</span>
+          <strong>₹{total}</strong>
+        </div>
+
+        <button
+          className="add-to-cart-btn"
+          onClick={onViewCart}
+        >
+          <ShoppingBag size={18} />
+          Add to cart
+          <ArrowRight size={18} />
+        </button>
+      </div>
+
+    </aside>
+  )
 }
